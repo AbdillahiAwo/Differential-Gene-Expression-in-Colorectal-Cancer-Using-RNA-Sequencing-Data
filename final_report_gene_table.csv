@@ -1,0 +1,8 @@
+Gene,logFC,adj.P.Val,Consistency_Percent,Regulation,name
+OTOP2,-4.21562724225708,1.28441409750969e-07,94.444,Downregulated,otopetrin 2
+BEST4,-4.53373382917708,1.49641484293429e-07,100.0,Downregulated,bestrophin 4
+CA7,-4.65198810477787,8.10034129756566e-07,100.0,Downregulated,carbonic anhydrase 7
+S100A11,1.53479790323328,2.70423759104158e-05,100.0,Upregulated,S100 calcium binding protein A11
+ETV4,2.95081023709387,4.73785781888205e-05,88.889,Upregulated,ETS variant transcription factor 4
+TEAD4,1.44477660334852,4.73785781888205e-05,88.889,Upregulated,TEA domain transcription factor 4
+CLDN1,2.75679102883438,5.88109558382838e-05,88.889,Upregulated,claudin 1

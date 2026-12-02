@@ -33,9 +33,11 @@ This project investigates gene expression differences between primary colorectal
 
 BEST4 and CA7 decreased in all 18 pairs; S100A11 increased in all 18. OTOP2, ETV4, TEAD4 and CLDN1 are additional representative candidates. FAM92A1 was annotated as CIBAR1; LOC541471 remained unresolved.
 
-![Volcano plot](figures/volcano_plot.png)
+<img width="989" height="690" alt="download-1" src="https://github.com/user-attachments/assets/997ba069-4338-4a42-adf7-73b34083d8a3" />
 
-![Top 30 gene heatmap](figures/top30_gene_heatmap.png)
+
+<img width="1370" height="889" alt="download" src="https://github.com/user-attachments/assets/a6efa561-0388-46aa-a5be-c64db02dafc9" />
+
 
 ## Reproduction
 Use Google Colab with Python, R and internet access for GEO downloads, Bioconductor and MyGene.info. Python dependencies include pandas, numpy, scipy, scikit-learn, matplotlib, seaborn, rpy2 and mygene. Install limma through BiocManager and enable `%load_ext rpy2.ipython`. Recorded versions: R 4.6.1, limma 4.0.0, Bioconductor 3.24, MyGene 3.2.2. Record remaining package versions from the final notebook rather than assuming them.

@@ -1,0 +1,22 @@
+name: colorectal-rnaseq
+channels:
+  - conda-forge
+  - bioconda
+channel_priority: strict
+dependencies:
+  - python
+  - pip
+  - r-base=4.6.1
+  - bioconductor-limma=4.0.0
+  - r-biocmanager=1.30.27
+  - r-statmod=1.5.2
+  - pip:
+      - pandas==2.2.3
+      - numpy==2.4.6
+      - scipy==1.16.3
+      - scikit-learn==1.6.1
+      - matplotlib==3.10.0
+      - seaborn==0.13.2
+      - mygene==3.2.2
+      - rpy2==3.5.17
+# Draft environment specification: package availability and solver not tested.
